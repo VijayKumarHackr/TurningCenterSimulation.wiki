@@ -4,8 +4,6 @@ A good simulator throws off a wealth of information to help you understand what'
 
 **Free and Opensource:** Most of the available software are proprietary and therefore they are not affordable by the students who want to learn. With this project we are willing to provide free and opensource software to Institutes and students.
 
-**Platform Independent:** Software is basically targeted at a particular operating system or environment but we want to make it work in all the Operating System without the necessity to write and fix code. Therefore, we chose to make it web based application and hence everyone with a latest browser can use our application provided that it is hosted on a server.
-
 **Quick Sanity Check:** You just posted some g-code out of your CAM program. Why not bring it up for a quick check in a good CNC Simulator. Are there any obvious errors being flagged? Does a quick visual check indicate nothing obvious is amiss? Most CAM programs have bugs (heck, all software does, the CAM people certainly aren't immune). Most of
 the time, their back plots and simulations are not true G-Code simulations. They're just geometry plots. 
 
