@@ -20,4 +20,9 @@ Turning center simulation software simulates CNC machining more efficient, more 
 * You can see exactly how the finished part will look cut on your machine in a virtual environment
 
 ## Motive of the Project
-The main goal of this project is to provide free and open-source solution for Turning Center Simulation which will be platform independent so that students can effectively use our service without any expenses.
+### To provide free and open source software to one and all  
+Generally, these simulation softwares are proprietary and the costs are too high that an institution might not effort to purchase for their students or trainee which leads wastage in resource and cause low productivity rate and high resource expenditure.
+### 3D simulation  
+Provides user virtual view for cutting, turning, facing etc of product. It provides perfect productivity by recursive use for products, which leads to less resource expenditure and high productivity
+### Platform independent  
+The interpretation and the simulation is totally web based, therefore, the user only requires a browser to use the service.
