@@ -2,10 +2,10 @@
 A lathe is a machine tool that rotates the workpiece on its axis to perform various operations such as cutting, sanding, knurling, drilling, or deformation, facing, turning, with tools that are applied to the workpiece to create an object with symmetry about an axis of rotation.
 
 ## CNC Lathe Machine
-Numerical Control(NC)
+### Numerical Control (NC)
 NC is the automation of machine tools that are operated by precisely programmed commands encoded on a storage medium, as opposed to controlled manually by hand wheels or levers, or mechanically automated by cams.
 
-## Computer Numerical Control(CNC)
+### Computer Numerical Control (CNC)
 In CNC computers play an integral part of the control. In modern CNC systems, end-to-end component design is highly automated using computer-aided design (CAD) and computer-aided manufacturing (CAM) programs. Eg:- G-codes, M-codes etc. The programs produce a computer file as address points that is interpreted to extract the commands needed to operate a particular machine by use of a post processor, and then loaded into the CNC machines for production.
 
 ## What is Turning?
